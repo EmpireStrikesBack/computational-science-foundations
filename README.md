@@ -56,7 +56,10 @@ The repository is transitioning from an initial machine learning curriculum to a
 
 ### Available now
 
-- [`docs/`](docs/README.md): existing educational guide and machine learning chapters.
+- [`ROADMAP.md`](ROADMAP.md): approved interdisciplinary curriculum and prerequisite relationships.
+- [`LEARNING_PROTOCOL.md`](LEARNING_PROTOCOL.md): learning, assessment, and scientific evidence requirements.
+- [`docs/`](docs/README.md): interdisciplinary documentation index and existing machine learning chapters.
+- [Historical research assessment](docs/research/HISTORICAL_RESEARCH_ASSESSMENT.md): historical evidence and architectural principles.
 - [`ex01.py`](ex01.py): introductory linear regression exercise.
 - `ex02.py`: synthetic regression and noise experiment, currently in development.
 - [`requirements.txt`](requirements.txt): pinned Python package versions.
@@ -98,10 +101,20 @@ Run the environment creation command in a fresh checkout without an existing `ex
 
 ## Relationship to independent research
 
-The curriculum supports long-term interests in computational neuroscience, multiscale biological modelling, computational biophysics, and coupled dynamical systems, including the independent BrainIAc and TesLab research projects.
+The curriculum supports long-term interests in computational neuroscience, multiscale biological modelling, computational biophysics, and coupled dynamical systems.
 
-These projects remain separate research platforms. The educational programme is not restricted to their immediate requirements, and conventional machine learning methods are studied on their own merits as well as for comparative research.
+BrainIAc is preserved as the historical predecessor of the planned Computational Biology Engine (CBE), its scientific and architectural successor. CBE will progressively reconstruct, verify, and extend computational models of living systems, from molecular interactions to organism-level dynamics.
+
+TesLab remains an independent research platform for coupled resonant systems and related physical investigations.
+
+The educational programme remains independent of these research platforms and is not restricted to their immediate requirements. Conventional machine learning methods are studied on their own merits as well as for comparative research.
+
+Research integration requires scientific, mathematical, numerical, and architectural review, including explicit API and ABI contracts where applicable.
 
 ## Current status
 
-The initial machine learning curriculum is underway. Introductory linear regression is complete; synthetic data, Gaussian noise, and model evaluation are being investigated. The interdisciplinary curriculum and repository structure will be developed progressively.
+The initial interdisciplinary curriculum comprises 418 modules across seven scientific disciplines, six educational stages, and five competency levels. The curriculum and learning protocol have been accepted as the initial educational baseline.
+
+The initial machine learning curriculum is underway. Introductory linear regression is complete; synthetic data, Gaussian noise, and model evaluation are being investigated in Exercise 2.
+
+Historical research exposure and guided exercise completion remain distinct from independently demonstrated competencies. Disciplinary documentation and research investigations will be developed progressively.
